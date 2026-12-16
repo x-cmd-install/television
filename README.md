@@ -38,22 +38,22 @@ Total: **39,901** lines of code across **250** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 6,472 · **Forks**: 202 · **Open issues**: 342 · **Contributors**: 101
+- **Stars**: 6,473 · **Forks**: 203 · **Open issues**: 342 · **Contributors**: 101
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 673 · **Open PRs**: 31 · **Closed issues**: 281 · **Open issues**: 61 · **Commits**: 1146
+- **Releases**: 86 · **Merged PRs**: 673 · **Open PRs**: 37 · **Closed issues**: 281 · **Open issues**: 61 · **Commits**: 1146
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 0 | 0 | 4 | 0 | 3 | 0 |
-| last60d | 2026-10-16 | 0 | 4 | 10 | 1 | 6 | 17 |
-| 90d | 2026-09-16 | 0 | 15 | 16 | 4 | 7 | 48 |
-| last180d | 2026-06-18 | 0 | 37 | 19 | 14 | 9 | 134 |
-| 360d | 2025-12-20 | 14 | 171 | 29 | 66 | 47 | 333 |
-| last720d | 2024-12-25 | 70 | 575 | 31 | 250 | 60 | 954 |
+| 30d | 2026-11-16 | 0 | 0 | 10 | 0 | 3 | 0 |
+| last60d | 2026-10-17 | 0 | 4 | 16 | 1 | 6 | 17 |
+| 90d | 2026-09-17 | 0 | 15 | 22 | 4 | 7 | 48 |
+| last180d | 2026-06-19 | 0 | 37 | 25 | 14 | 9 | 134 |
+| 360d | 2025-12-21 | 14 | 171 | 35 | 66 | 47 | 333 |
+| last720d | 2024-12-26 | 70 | 575 | 37 | 249 | 60 | 952 |
 
 ## Release assets
 
@@ -91,4 +91,4 @@ Install metadata for television lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T20:04:56Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T11:58:03Z._
