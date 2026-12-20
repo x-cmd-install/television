@@ -79,7 +79,7 @@
   binname: television
   visiblename: textproc/television
   version: 0.15.9
-  origversion: 0.15.9_3
+  origversion: 0.15.9_4
   status: newest
   summary: Fast and extensible general purpose fuzzy finder TUI
   maintainers:
