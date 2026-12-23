@@ -1,3 +1,36 @@
+- repo: manjaro_testing
+  subrepo: extra
+  srcname: television
+  binname: television
+  visiblename: television
+  version: 0.15.9
+  origversion: 0.15.9-1
+  status: newest
+  summary: A general purpose fuzzy finder for your terminal
+  licenses:
+    - MIT
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: television
+  binname: television
+  visiblename: television
+  version: 0.15.9
+  origversion: 0.15.9-1
+  status: newest
+  summary: A general purpose fuzzy finder for your terminal
+  licenses:
+    - MIT
+- repo: manjaro_stable
+  subrepo: extra
+  srcname: television
+  binname: television
+  visiblename: television
+  version: 0.15.9
+  origversion: 0.15.9-1
+  status: newest
+  summary: A general purpose fuzzy finder for your terminal
+  licenses:
+    - MIT
 - repo: alt_p11
   srcname: television
   binnames:
@@ -219,39 +252,6 @@
     - MIT
   categories:
     - sysutils
-- repo: manjaro_stable
-  subrepo: extra
-  srcname: television
-  binname: television
-  visiblename: television
-  version: 0.15.9
-  origversion: 0.15.9-1
-  status: newest
-  summary: A general purpose fuzzy finder for your terminal
-  licenses:
-    - MIT
-- repo: manjaro_testing
-  subrepo: extra
-  srcname: television
-  binname: television
-  visiblename: television
-  version: 0.15.9
-  origversion: 0.15.9-1
-  status: newest
-  summary: A general purpose fuzzy finder for your terminal
-  licenses:
-    - MIT
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: television
-  binname: television
-  visiblename: television
-  version: 0.15.9
-  origversion: 0.15.9-1
-  status: newest
-  summary: A general purpose fuzzy finder for your terminal
-  licenses:
-    - MIT
 - repo: nix_stable_24_11
   srcname: television
   visiblename: television
@@ -381,3 +381,5 @@
   summary: A very fast, portable and hackable fuzzy finder
   maintainers:
     - gouranga.das.khulna@gmail.com
+  categories:
+    - Utilities
