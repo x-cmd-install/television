@@ -42,18 +42,18 @@ Total: **39,901** lines of code across **250** files in the top 5 languages.
 
 ## Totals (cumulative)
 
-- **Releases**: 86 · **Merged PRs**: 673 · **Open PRs**: 39 · **Closed issues**: 281 · **Open issues**: 61 · **Commits**: 1146
+- **Releases**: 86 · **Merged PRs**: 673 · **Open PRs**: 40 · **Closed issues**: 281 · **Open issues**: 61 · **Commits**: 1146
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 0 | 10 | 0 | 2 | 0 |
-| last60d | 2026-10-23 | 0 | 3 | 16 | 0 | 4 | 17 |
-| 90d | 2026-09-23 | 0 | 10 | 24 | 3 | 6 | 31 |
-| last180d | 2026-06-25 | 0 | 36 | 27 | 14 | 9 | 134 |
-| 360d | 2025-12-27 | 13 | 165 | 37 | 64 | 47 | 323 |
-| last720d | 2025-01-01 | 64 | 526 | 39 | 240 | 59 | 948 |
+| 30d | 2026-11-23 | 0 | 0 | 11 | 0 | 2 | 0 |
+| last60d | 2026-10-24 | 0 | 3 | 17 | 0 | 4 | 17 |
+| 90d | 2026-09-24 | 0 | 10 | 25 | 3 | 6 | 31 |
+| last180d | 2026-06-26 | 0 | 36 | 28 | 14 | 9 | 134 |
+| 360d | 2025-12-28 | 13 | 164 | 38 | 64 | 47 | 323 |
+| last720d | 2025-01-02 | 63 | 525 | 40 | 238 | 59 | 948 |
 
 ## Release assets
 
@@ -82,6 +82,16 @@ Total: **39,901** lines of code across **250** files in the top 5 languages.
 | [tv-0.15.9-x86_64-unknown-linux-musl.sha256](https://github.com/alexpasmantier/television/releases/download/0.15.9/tv-0.15.9-x86_64-unknown-linux-musl.sha256) | 109 B | `native/linux/x64/musl` |
 | [tv-0.15.9-x86_64-unknown-linux-musl.tar.gz](https://github.com/alexpasmantier/television/releases/download/0.15.9/tv-0.15.9-x86_64-unknown-linux-musl.tar.gz) | 3.9 MiB | `native/linux/x64/musl` |
 
+## Distribution status
+
+Reported by **29** distros on [repology.org](https://repology.org/project/television). **15** are ✅ on the latest upstream release, **11** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Arch | `0.15.9` | ✅ latest |
+| Homebrew | `0.15.9` | ✅ latest |
+| Nix unstable | `0.15.9` | ✅ latest |
+
 ## Improve this data
 
 Install metadata for television lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `television` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -91,4 +101,4 @@ Install metadata for television lives in the [x-cmd/install](https://github.com/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T07:28:49Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T06:35:26Z._
