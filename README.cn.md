@@ -38,22 +38,22 @@ x install television
 
 ## 流行度
 
-- **Star**: 6,490 · **Fork**: 203 · **开放 issue**: 344 · **贡献者**: 101
+- **Star**: 6,490 · **Fork**: 203 · **开放 issue**: 345 · **贡献者**: 101
 
 ## 累计统计
 
-- **发布数**: 86 · **已合并 PR**: 673 · **开放 PR**: 41 · **已关闭 issue**: 281 · **开放 issue**: 63 · **提交数**: 1146
+- **发布数**: 86 · **已合并 PR**: 673 · **开放 PR**: 41 · **已关闭 issue**: 281 · **开放 issue**: 64 · **提交数**: 1146
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 0 | 0 | 12 | 0 | 3 | 0 |
-| last60d | 2026-10-26 | 0 | 3 | 17 | 0 | 6 | 17 |
-| 90d | 2026-09-26 | 0 | 10 | 25 | 3 | 8 | 31 |
-| last180d | 2026-06-28 | 0 | 36 | 29 | 14 | 11 | 134 |
-| 360d | 2025-12-30 | 12 | 164 | 39 | 64 | 49 | 323 |
-| last720d | 2025-01-04 | 63 | 520 | 41 | 237 | 61 | 948 |
+| 30d | 2026-11-26 | 0 | 0 | 12 | 0 | 4 | 0 |
+| last60d | 2026-10-27 | 0 | 3 | 17 | 0 | 7 | 17 |
+| 90d | 2026-09-27 | 0 | 10 | 25 | 3 | 9 | 31 |
+| last180d | 2026-06-29 | 0 | 36 | 29 | 14 | 12 | 134 |
+| 360d | 2025-12-31 | 12 | 164 | 39 | 63 | 50 | 323 |
+| last720d | 2025-01-05 | 62 | 518 | 41 | 237 | 62 | 948 |
 
 ## Release 资产
 
@@ -82,16 +82,6 @@ x install television
 | [tv-0.15.9-x86_64-unknown-linux-musl.sha256](https://github.com/alexpasmantier/television/releases/download/0.15.9/tv-0.15.9-x86_64-unknown-linux-musl.sha256) | 109 B | `native/linux/x64/musl` |
 | [tv-0.15.9-x86_64-unknown-linux-musl.tar.gz](https://github.com/alexpasmantier/television/releases/download/0.15.9/tv-0.15.9-x86_64-unknown-linux-musl.tar.gz) | 3.9 MiB | `native/linux/x64/musl` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/television) 上共有 **29** 个发行版报告此项目。**15** 个 ✅ 已是最新上游版本，**11** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Arch | `0.15.9` | ✅ latest |
-| Homebrew | `0.15.9` | ✅ latest |
-| Nix unstable | `0.15.9` | ✅ latest |
-
 ## 改进这些数据
 
 television 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `television` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -101,4 +91,4 @@ television 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/instal
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261225.yml` · 2026-12-25T06:55:50Z._
+_数据快照: `data/card/261226.yml` · 2026-12-26T06:57:39Z._
